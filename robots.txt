@@ -1,0 +1,7 @@
+# robots.txt for F Combinator
+# https://fcombinator.vercel.app/
+
+User-agent: *
+Allow: /
+
+Sitemap: https://fcombinator.vercel.app/sitemap.xml

@@ -1,0 +1,18 @@
+{
+  "name": "F Combinator",
+  "short_name": "F Combinator",
+  "description": "Technology builder community in Lalmohan, Bhola, Bangladesh for young programmers, aspiring entrepreneurs, and startup founders.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "https://lh3.googleusercontent.com/d/1arL8ffLTEQ3ElR4uchA9te8mh9_0xAMs",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
